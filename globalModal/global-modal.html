@@ -1,0 +1,38 @@
+<!-- global-modal.html -->
+<div class="modal fade" id="globalModal" tabindex="-1" aria-labelledby="globalModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" id="globalModalDialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="globalModalLabel">Modal Title</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="globalModalForm">
+
+                    <!-- Common field -->
+                    <div class="mb-3 field-common">
+                        <label>Name</label>
+                        <input type="text" name="name" class="form-control" required>
+                    </div>
+
+                    <!-- Add User Only -->
+                    <div class="mb-3 field-user" style="display:none;">
+                        <label>Father Name</label>
+                        <input type="text" name="father_name" class="form-control">
+                    </div>
+
+                    <!-- Add Company Only -->
+                    <div class="mb-3 field-company" style="display:none;">
+                        <label>Website</label>
+                        <input type="url" name="website" class="form-control">
+                    </div>
+
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="submit" class="btn btn-primary" form="globalModalForm">Save</button>
+            </div>
+        </div>
+    </div>
+</div>
